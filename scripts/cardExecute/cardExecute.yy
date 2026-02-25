@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cardExecute",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cardExecute",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

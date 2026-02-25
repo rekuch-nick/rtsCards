@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"charMoveUtil",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"charMoveUtil",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
