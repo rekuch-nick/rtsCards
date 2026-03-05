@@ -30,9 +30,8 @@ if(ww.state == State.play){
 		drawBar(1110, 530, 200, 30, ww.portal.hp, ww.portal.hpMax, c_orange, c_purple, "FOE");
 	}
 	
-	draw_text(420, 540, "STR " + string(getStr(pc)));
-	
-	draw_text(620, 540, "DEX " + string(getDex(pc)));
+	//draw_text(420, 540, "STR " + string(getStr(pc)));
+	//draw_text(620, 540, "DEX " + string(getDex(pc)));
 	
 	
 }

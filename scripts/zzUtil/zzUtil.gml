@@ -17,3 +17,12 @@ function drawBar(xx, yy, w, h, val, maxVal, colTop, colBot, txt){
 	draw_rectangle_color(xx + 4, yy + 4, xx + 4 + wAdjusted, yy + h - 4, colTop, colTop, colBot, colBot, false);
 	draw_text(xx + 8, yy + 8, txt);
 }
+
+function mouseOnMe(){
+	if(mouse_x >= x && mouse_x < x + sprite_width){
+		if(mouse_y >= y && mouse_y < y + sprite_height){
+			return true;
+		}
+	}
+	return false;
+}

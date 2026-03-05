@@ -10,7 +10,7 @@ function cardExecute(card){
 		var cords = getMoblessSpaceAround(pc.xSpot, pc.ySpot);
 		if(cords == noone){ return false; }
 		
-		ww.mmap[cords.a, cords.b] = instance_create_depth(cords.a * ww.xPix, cords.b * ww.yPix, -200, card.summon);
+		ww.mmap[cords.a, cords.b] = instance_create_depth(cords.a * ww.xPix, cords.b * ww.yPix, ww.layerMob, card.summon);
 		return true;
 	}
 	

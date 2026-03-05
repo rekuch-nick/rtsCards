@@ -46,10 +46,9 @@ if(roll(wanderChance)){
 	xTar = pc.xSpot;
 	yTar = pc.ySpot;
 	if(aly){
-		if(ww.portal != noone){
-			xTar = ww.portal.xSpot;
-			yTar = ww.portal.ySpot;
-		}
+		//if(ww.portal != noone){ xTar = ww.portal.xSpot; yTar = ww.portal.ySpot; }
+		xTar = irandom_range(ww.W - 5, ww.W - 1);
+		yTar = irandom_range(0, ww.H - 1);
 	}
 	
 	if(!aly){
@@ -73,7 +72,7 @@ if(roll(wanderChance)){
 	if(aly){
 		
 		if(ai == AI.simple){
-			if(roll(50)){
+			if(roll(75)){
 				if(xTar > xSpot){ xt ++; }
 				if(xTar < xSpot){ xt --; }
 			} else {

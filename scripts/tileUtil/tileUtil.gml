@@ -33,3 +33,18 @@ function getMoblessSpaceAround(xx, yy){
 	return noone;
 	
 }
+
+
+
+
+function getMoblessSpaceOnLeft(){
+	var bb = irandom_range(0, ww.H - 1);
+	for(var i=0; i<ww.H; i++){
+		if(ww.mmap[0, bb] == noone){
+			if(ww.bmap[0, bb] == noone){
+				return {a:0, b:bb};
+			}
+		}
+	}
+	return noone;
+}

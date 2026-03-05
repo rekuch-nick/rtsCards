@@ -3,7 +3,7 @@ input();
 
 xSpot = floor(x / ww.xPix);
 ySpot = floor(y / ww.yPix);
-depth = -101;
+depth = ww.layerMob - 1;
 
 
 aly = 1;
@@ -25,3 +25,12 @@ passWall = false;
 reflectDmg = 0;
 
 eDeck = variable_clone(deck);
+
+
+autoShots = ["Fire", "Ice"];
+autoShotIndex = 0;
+shotCD = 30;
+
+commonSummon = ["Golem", "Snake"];
+commonSummonIndex = 0;
+commonSummonCD = 90;
